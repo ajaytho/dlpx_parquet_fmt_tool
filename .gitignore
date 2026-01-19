@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Logs
+*.log
+
+# IDE / Editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python packaging
+*.egg-info/
+.eggs/
+
+Instructions.md
+Installation.docx
+*Installation.docx*
+setenv.sh
+dlpx_parquet_fmt_tool.log
+dlpxdlpx_parquet_fmt_tool.log
+dlpx_parquet_fmt_tool.spec
+dlpx_parquet_fmt_tool/.envrc
+dlpx_parquet_fmt_tool/.python-version
+
+*.parquet
+*.fmt
+
+.python-version
+.envrc
